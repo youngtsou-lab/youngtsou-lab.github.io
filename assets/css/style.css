@@ -318,6 +318,23 @@ h3 {
 }
 .card-fig img { width: 100%; height: 100%; object-fit: contain; display: block; }
 
+/* Wide card (ongoing research): figure left, text right, spans both columns */
+.card-wide { grid-column: 1 / -1; flex-direction: row; }
+.card-wide .card-fig { flex: 0 0 50%; }
+.card-wide .card-body { justify-content: center; padding: 28px 32px; }
+.card-fig.card-fig-dark, .modal-fig.modal-fig-dark { background: #0f1216; padding: 0; }
+.card-fig-dark img { object-fit: cover; }
+.status-badge {
+  align-self: flex-start;
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 2px 10px;
+  border: 1px solid #5fb38a;
+  border-radius: 999px;
+  color: #7fd1a8;
+  font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+}
+
 .card-body { padding: 22px 24px 24px; display: flex; flex-direction: column; flex: 1; }
 .card-title {
   font-family: var(--serif);
@@ -713,6 +730,9 @@ body.modal-open { overflow: hidden; }
   .skills dd { margin-bottom: 10px; }
   .tl-item { grid-template-columns: 1fr; gap: 4px; }
   .pub-main.is-clickable { margin: -10px -12px; padding: 10px 12px; }
+  .card-wide { flex-direction: column; }
+  .card-wide .card-fig { flex: none; }
+  .card-wide .card-body { padding: 22px 24px 24px; }
   .gallery-stage { height: auto; overflow: visible; border: 0; background: none; border-radius: 0; }
   .map-viewport {
     position: relative;
