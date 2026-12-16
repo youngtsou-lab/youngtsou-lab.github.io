@@ -7,8 +7,8 @@
 (function () {
   const KEY = 'site-lang';
   const TITLES = {
-    en: 'Chih-Yang Tsou | Tectonic Geodesy & Geomorphology',
-    zh: '鄒志揚 | 構造測地學與構造地形學',
+    en: 'Chih-Yang Tsou',
+    zh: 'Chih-Yang Tsou',
   };
   const btn = document.querySelector('.lang-toggle');
 
