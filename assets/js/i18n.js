@@ -2,10 +2,9 @@
 // English / 中文 language switch
 // Any element with data-zh="..." gets its content swapped.
 // The English original is kept automatically in data-en.
-// The choice is remembered in localStorage.
+// The site always opens in English; the choice is not remembered between visits.
 // =====================================================================
 (function () {
-  const KEY = 'site-lang';
   const TITLES = {
     en: 'Chih-Yang Tsou',
     zh: 'Chih-Yang Tsou',
@@ -20,13 +19,11 @@
     });
     document.title = TITLES[lang];
     if (btn) btn.textContent = lang === 'zh' ? 'EN' : '中文';
-    try { localStorage.setItem(KEY, lang); } catch (e) { /* private mode */ }
     document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
   }
 
-  let lang = 'en';
-  try { lang = localStorage.getItem(KEY) === 'zh' ? 'zh' : 'en'; } catch (e) { /* ignore */ }
-  if (lang === 'zh') apply('zh');
+  let lang = 'en';   // default language on every visit
+  try { localStorage.removeItem('site-lang'); } catch (e) { /* clear the old saved choice */ }
 
   if (btn) btn.addEventListener('click', () => {
     lang = lang === 'zh' ? 'en' : 'zh';

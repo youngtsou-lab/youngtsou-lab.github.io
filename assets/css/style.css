@@ -473,6 +473,21 @@ h3 {
 .tl-meta { color: var(--muted); font-size: 15px; margin-top: 2px !important; }
 .tl-desc { color: #cfd4da; margin-top: 8px !important; }
 
+/* ---------- Beyond research (hobbies) ---------- */
+.hobby-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.hobby-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.hobby-card img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.hobby-card figcaption { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px 14px; }
+.hobby-tag { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+.hobby-title { font-weight: 600; font-size: 15px; line-height: 1.35; }
+.hobby-meta { color: var(--muted); font-size: 13px; line-height: 1.45; }
+
 /* ---------- Gallery ---------- */
 .section-intro { color: var(--muted); margin: -16px 0 36px; max-width: 72ch; }
 
@@ -493,7 +508,10 @@ h3 {
 
 .gallery-stage {
   position: relative;
-  height: 720px;
+  /* fit the browser window below the sticky nav bar (61px) with a small margin; 420–720px */
+  height: clamp(420px, calc(100vh - 61px - 40px), 720px);
+  height: clamp(420px, calc(100svh - 61px - 40px), 720px);
+  scroll-margin-top: 81px;   /* land just below the sticky nav when scrolled to */
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -700,6 +718,7 @@ body.modal-open { overflow: hidden; }
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .cards { grid-template-columns: 1fr; }
+  .hobby-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 760px) {
@@ -736,6 +755,7 @@ body.modal-open { overflow: hidden; }
   .tl-item { grid-template-columns: 1fr; gap: 4px; }
   .pub-main.is-clickable { margin: -10px -12px; padding: 10px 12px; }
   .card-wide { flex-direction: column; }
+  .hobby-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .card-wide .card-fig { flex: none; }
   .card-wide .card-body { padding: 22px 24px 24px; }
   .gallery-stage { height: auto; overflow: visible; border: 0; background: none; border-radius: 0; }

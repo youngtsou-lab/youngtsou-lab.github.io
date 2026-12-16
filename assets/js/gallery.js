@@ -352,7 +352,7 @@ const GALLERY = [
     const site = GALLERY.find((g) => g.id === id);
     if (!site) return;
     switchRegion(REGIONS.find((r) => r.id === regionOf(site)));
-    document.getElementById('gallery').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    (mobile() ? document.getElementById('gallery') : stage).scrollIntoView({ behavior: 'smooth', block: 'start' });
     setTimeout(() => { if (current !== site) select(site); }, 600);
   };
 
