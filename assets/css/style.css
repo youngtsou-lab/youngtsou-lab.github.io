@@ -322,8 +322,13 @@ h3 {
 .card-wide { grid-column: 1 / -1; flex-direction: row; }
 .card-wide .card-fig { flex: 0 0 50%; }
 .card-wide .card-body { justify-content: center; padding: 28px 32px; }
-.card-fig.card-fig-dark, .modal-fig.modal-fig-dark { background: #0f1216; padding: 0; }
-.card-fig-dark img { object-fit: cover; }
+/* Text-only card (ongoing research without a figure yet): not clickable */
+.card-text { cursor: default; }
+.card-text:hover { transform: none; border-color: var(--line); background: var(--surface); }
+.card-text .card-body { padding: 28px 32px; }
+.card-text .card-title { margin-bottom: 8px; }
+.card-text .authors { margin-bottom: 12px; }
+.card-desc { margin: 0 0 16px; color: #cfd4da; max-width: 80ch; }
 .status-badge {
   align-self: flex-start;
   display: inline-block;
