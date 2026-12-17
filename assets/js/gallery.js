@@ -39,7 +39,7 @@ const GALLERY = [
     zh: '花蓮太魯閣',
     subtitle: 'Tailuko Belt · Coseismic landslides of the 2024 Hualien earthquake',
     subtitleZh: '太魯閣帶 · 2024 年 0403 花蓮地震同震山崩',
-    x: 81.7, y: 34.4, label: 'left',
+    x: 81.7, y: 34.4, label: 'right',
     photos: [
       { src: 'assets/img/gallery/taroko-1.jpg', title: 'Coseismic landslide',
         caption: 'A large landslide scar on the steep walls of Taroko Gorge, triggered by the April 3, 2024 Hualien earthquake. An RTK GNSS receiver stands in the foreground.',
@@ -150,6 +150,82 @@ const GALLERY = [
         titleZh: '玉里帶與太魯閣帶接觸帶的糜稜岩', captionZh: '位於玉里帶與太魯閣帶接觸的剪切帶，糜稜岩中可見大量呈塑性變形的石英脈，指示左移剪切。以筆作為比例尺。' },
     ],
   },
+  // ---------------- Western Foothills ----------------
+  {
+    id: 'huoyanshan',
+    name: 'Huoyanshan, Miaoli',
+    zh: '苗栗火炎山',
+    subtitle: 'Western Foothills · Pleistocene Toukoshan Formation conglomerate',
+    subtitleZh: '西部麓山帶 · 更新世頭嵙山層礫岩',
+    x: 51.0, y: 27.8, label: 'left',
+    photos: [
+      { src: 'assets/img/gallery/huoyanshan-1.jpg', title: 'Huoyanshan badlands',
+        caption: 'Poorly consolidated conglomerate of the Toukoshan Formation is deeply dissected by gullies, forming sharp ridges and steep badland slopes.',
+        titleZh: '火炎山惡地', captionZh: '頭嵙山層膠結不良的礫岩受強烈的蝕溝侵蝕，形成尖銳的稜脊與陡峭的惡地地形。' },
+    ],
+  },
+  {
+    id: 'sanyi',
+    name: 'Sanyi Fault',
+    zh: '三義斷層',
+    subtitle: 'Western Foothills · Sanyi Fault outcrop',
+    subtitleZh: '西部麓山帶 · 三義斷層露頭',
+    x: 51.3, y: 31.6, label: 'right',
+    photos: [
+      { src: 'assets/img/gallery/sanyi-1.jpg', title: 'Sanyi Fault outcrop',
+        caption: 'Along the Sanyi Fault, the Kueichulin Formation is thrust over the Toukoshan Formation.',
+        titleZh: '三義斷層露頭', captionZh: '桂竹林層沿三義斷層逆衝至頭嵙山層之上。' },
+      { src: 'assets/img/gallery/sanyi-2.jpg', title: 'Uplifted bedrock west of the Sanyi Fault',
+        caption: 'Bedrock uplift is still visible west of the Sanyi Fault, indicating that the deformation front lies farther west.',
+        titleZh: '三義斷層以西的底岩抬升', captionZh: '三義斷層以西仍可見底岩抬升，顯示變形前緣構造位於更西側。' },
+    ],
+  },
+  {
+    id: 'chelungpu',
+    name: 'Chelungpu Fault',
+    zh: '車籠埔斷層',
+    subtitle: 'Western Foothills · Source fault of the 1999 Chi-Chi earthquake',
+    subtitleZh: '西部麓山帶 · 1999 年集集地震發震斷層',
+    x: 49.9, y: 37.7, label: 'left',
+    photos: [
+      { src: 'assets/img/gallery/chelungpu-scarp.jpg', title: 'Fault scarp',
+        caption: 'A fault scarp formed by the uplift along the Chelungpu Fault during the 1999 Chi-Chi (921) earthquake.',
+        titleZh: '斷層崖', captionZh: '1999 年 921 集集地震時，車籠埔斷層錯動造成抬升所形成的斷層崖。' },
+      { src: 'assets/img/gallery/chelungpu-chinshui.jpg', title: 'Chinshui Shale in the Ganxi riverbed',
+        caption: 'An outcrop of the Chinshui Shale in the Ganxi riverbed close to the Chelungpu Fault, showing evidence of intense shearing.',
+        titleZh: '乾溪河床的錦水頁岩露頭', captionZh: '位於乾溪河床、靠近車籠埔斷層的錦水頁岩露頭，可見受強烈剪切的現象。' },
+    ],
+  },
+  {
+    id: 'taian',
+    name: "Tai'an, Miaoli",
+    zh: '苗栗泰安',
+    subtitle: 'Western Foothills · Piling Shale',
+    subtitleZh: '西部麓山帶 · 碧靈頁岩',
+    x: 60.1, y: 25.8, label: 'right',
+    photos: [
+      { src: 'assets/img/gallery/taian-fold.jpg', title: 'Small-scale folds in the Piling Shale',
+        caption: 'The Piling Shale is stratigraphically equivalent to the Taliao Formation in northern Taiwan. Interbedded sandstone layers and small-scale fold hinges are visible in this outcrop.',
+        titleZh: '碧靈頁岩中的小尺度褶皺', captionZh: '碧靈頁岩的地層層位與北部的大寮層相當；露頭中可見夾有砂岩，並有小尺度的褶皺軸。' },
+    ],
+  },
+  // ---------------- Hengchun Peninsula ----------------
+  {
+    id: 'sichongxi',
+    name: 'Sichongxi, Pingtung',
+    zh: '屏東四重溪',
+    subtitle: 'Hengchun Peninsula · Pillow lava in the Kenting Mélange',
+    subtitleZh: '恆春半島 · 墾丁混同層中的枕狀熔岩',
+    x: 52.2, y: 91.3, label: 'left',
+    photos: [
+      { src: 'assets/img/gallery/mudan-kenting-melange.jpg', title: 'Pillow lava in the Kenting Mélange',
+        caption: 'Pillow lava within the Kenting Mélange. The mélange contains remnants of the South China Sea plate, incorporated into the accretionary wedge during subduction.',
+        titleZh: '墾丁混同層中的枕狀熔岩', captionZh: '墾丁混同層中的枕狀熔岩。混同層中包含南中國海板塊的部分殘餘，於隱沒過程中被捲入增積岩體。' },
+      { src: 'assets/img/gallery/sichongxi-pillow.jpg', title: 'Pillow lava (close-up)',
+        caption: '',
+        titleZh: '枕狀熔岩（近照）', captionZh: '' },
+    ],
+  },
   // ---------------- New Zealand ----------------
   {
     id: 'nz-wellington-fault',
@@ -199,6 +275,31 @@ const GALLERY = [
 ];
 
 // =====================================================================
+// Geologic provinces of Taiwan: the Taiwan map is browsed by province,
+// not by single location. Order: west → east.
+// =====================================================================
+const PROVINCES = [
+  { id: 'penghu', thumb: 'assets/img/gallery/thumbs/penghu.jpg', name: 'Penghu Islands', zh: '澎湖群島',
+    subtitle: 'Taiwan Strait · Miocene basalts', subtitleZh: '臺灣海峽 · 中新世玄武岩',
+    sites: ['penghu'] },
+  { id: 'foothills', thumb: 'assets/img/gallery/thumbs/foothills.jpg', name: 'Western Foothills', zh: '西部麓山帶',
+    subtitle: 'Fold-and-thrust belt of western Taiwan', subtitleZh: '臺灣西部褶皺逆衝帶',
+    sites: ['huoyanshan', 'sanyi', 'chelungpu', 'taian'] },
+  { id: 'wedge', thumb: 'assets/img/gallery/thumbs/wedge.jpg', name: 'SW Taiwan Accretionary Wedge', zh: '西南部增積岩體',
+    subtitle: 'Offshore SW Taiwan · Hengchun Peninsula', subtitleZh: '臺灣西南外海 · 恆春半島',
+    sites: ['liuchiu', 'sichongxi'] },
+  { id: 'hsuehshan', thumb: 'assets/img/gallery/thumbs/hsuehshan.jpg', name: 'Hsuehshan Range', zh: '雪山山脈帶',
+    subtitle: 'Paleogene slate belt', subtitleZh: '古第三紀板岩帶',
+    sites: ['shihcheng'] },
+  { id: 'tananao', thumb: 'assets/img/gallery/thumbs/tananao.jpg', name: 'Eastern Central Range', zh: '中央山脈東翼',
+    subtitle: 'Tananao Complex · Tailuko and Yuli Belts', subtitleZh: '大南澳變質雜岩 · 太魯閣帶與玉里帶',
+    sites: ['taroko', 'scih'] },
+  { id: 'coastal', thumb: 'assets/img/gallery/thumbs/coastal.jpg', name: 'Coastal Range & Luzon Arc', zh: '海岸山脈與呂宋島弧',
+    subtitle: 'Luzon volcanic arc, colliding and offshore', subtitleZh: '呂宋火山島弧：碰撞帶與海上島弧',
+    sites: ['biexi', 'lanyu'] },
+];
+
+// =====================================================================
 // Rendering: map → click a marker → zoom in + side panel with photo cards
 // =====================================================================
 (function () {
@@ -218,6 +319,21 @@ const GALLERY = [
   const markers = {};
   const isZh = () => document.documentElement.lang.startsWith('zh');
   const nameOf = (site) => (isZh() ? site.zh : site.name);
+  const byId = (id) => GALLERY.find((g) => g.id === id);
+  // A "group" is what the panel shows: a province (Taiwan) or a single site (abroad)
+  const GROUPS = PROVINCES.map((p) => {
+    const members = p.sites.map(byId);
+    const xs = members.map((m) => m.x), ys = members.map((m) => m.y);
+    const spread = Math.max(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys));
+    return Object.assign({}, p, {
+      isProvince: true, members,
+      x: (Math.min(...xs) + Math.max(...xs)) / 2,
+      y: (Math.min(...ys) + Math.max(...ys)) / 2,
+      zoomFactor: spread > 15 ? 0.5 : 1,
+    });
+  });
+  const groupOf = (site) => GROUPS.find((g) => g.members.includes(site))
+    || { id: site.id, name: site.name, zh: site.zh, subtitle: site.subtitle, subtitleZh: site.subtitleZh, x: site.x, y: site.y, members: [site] };
 
   // ---- Size and centre the map inside the stage ----
   let base = { left: 0, top: 0, w: 0, h: 0 };
@@ -242,7 +358,8 @@ const GALLERY = [
       const sh = mobile() ? sw / region.ratio : stage.clientHeight;
       const cx = mobile() ? sw / 2 : sw * 0.24;   // centre of the map area (left of the panel)
       const cy = sh / 2;
-      const w = base.w * region.zoom, h = base.h * region.zoom;
+      const z = region.zoom * (site.zoomFactor || 1);
+      const w = base.w * z, h = base.h * z;
       box = { left: cx - (site.x / 100) * w, top: cy - (site.y / 100) * h, w, h };
     }
     Object.assign(map.style, {
@@ -250,12 +367,9 @@ const GALLERY = [
     });
   }
 
-  function renderPanel(site) {
+  function photoCards(site) {
     const zh = isZh();
-    panel.querySelector('.panel-name').textContent = zh ? site.zh : site.name;
-    panel.querySelector('.panel-zh').textContent = zh ? site.name : site.zh;
-    panel.querySelector('.panel-sub').textContent = zh ? (site.subtitleZh || site.subtitle) : site.subtitle;
-    panel.querySelector('.photo-cards').innerHTML = site.photos.map((p) => {
+    return site.photos.map((p) => {
       const title = zh ? (p.titleZh || p.title) : p.title;
       const caption = zh ? (p.captionZh || p.caption) : p.caption;
       return `
@@ -269,16 +383,33 @@ const GALLERY = [
     }).join('');
   }
 
-  function select(site) {
-    current = site;
+  function renderPanel(group) {
+    const zh = isZh();
+    panel.querySelector('.panel-name').textContent = zh ? group.zh : group.name;
+    panel.querySelector('.panel-zh').textContent = zh ? group.name : group.zh;
+    panel.querySelector('.panel-sub').textContent = zh ? (group.subtitleZh || group.subtitle) : group.subtitle;
+    panel.querySelector('.photo-cards').innerHTML = group.isProvince
+      ? group.members.map((m) => `
+      <section class="panel-site" data-site="${esc(m.id)}">
+        <h4 class="panel-site-name">${esc(zh ? m.zh : m.name)}</h4>
+        <p class="panel-site-sub">${esc(zh ? (m.subtitleZh || m.subtitle) : m.subtitle)}</p>
+        <div class="photo-cards">${photoCards(m)}</div>
+      </section>`).join('')
+      : photoCards(group.members[0]);
+  }
+
+  function select(group) {
+    current = group;
     stage.classList.add('is-open');
-    Object.values(markers).forEach((m) => m.classList.toggle('is-active', m === markers[site.id]));
-    renderPanel(site);
+    const ids = group.members.map((m) => m.id);
+    Object.entries(markers).forEach(([id, m]) => m.classList.toggle('is-active', ids.includes(id)));
+    provButtons.forEach((b) => { const on = b.dataset.prov === group.id; b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on); });
+    renderPanel(group);
     panel.hidden = false;
     panel.scrollTop = 0;
     void panel.offsetWidth;            // force layout so the slide-in transition runs
     panel.classList.add('is-visible');
-    zoomTo(site);
+    zoomTo(group);
     if (mobile()) setTimeout(() => panel.scrollIntoView({ behavior: 'smooth', block: 'start' }), 350);
   }
 
@@ -286,6 +417,7 @@ const GALLERY = [
     current = null;
     stage.classList.remove('is-open');
     Object.values(markers).forEach((m) => m.classList.remove('is-active'));
+    provButtons.forEach((b) => { b.classList.remove('is-active'); b.setAttribute('aria-pressed', 'false'); });
     panel.classList.remove('is-visible');
     setTimeout(() => { if (!current) panel.hidden = true; }, 400);
     zoomTo(null);
@@ -306,10 +438,25 @@ const GALLERY = [
     m.style.top = site.y + '%';
     m.setAttribute('aria-label', `${site.name}: ${site.photos.length} photos`);
     m.innerHTML = `<span class="map-dot"></span><span class="map-label">${esc(nameOf(site))}</span>`;
-    m.addEventListener('click', () => (current === site ? close() : select(site)));
+    m.addEventListener('click', () => { const g = groupOf(site); current && current.id === g.id ? close() : select(g); });
     map.appendChild(m);
     markers[site.id] = m;
   }
+
+  // ---- Province buttons (Taiwan only) ----
+  const provBar = document.getElementById('province-tabs');
+  const provButtons = GROUPS.map((g) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'province-tab';
+    b.dataset.prov = g.id;
+    b.setAttribute('aria-pressed', 'false');
+    b.innerHTML = `<img src="${esc(g.thumb)}" alt="" loading="lazy"><span class="province-name"></span>`;
+    b.querySelector('.province-name').textContent = isZh() ? g.zh : g.name;
+    b.addEventListener('click', () => (current && current.id === g.id ? close() : select(g)));
+    if (provBar) provBar.appendChild(b);
+    return b;
+  });
 
   // ---- Region tabs ----
   const tabButtons = REGIONS.map((r) => {
@@ -326,7 +473,9 @@ const GALLERY = [
   function switchRegion(r) {
     if (r === region) return;
     if (current) { current = null; stage.classList.remove('is-open'); panel.classList.remove('is-visible'); panel.hidden = true; }
+    provButtons.forEach((b) => b.classList.remove('is-active'));
     region = r;
+    if (provBar) provBar.hidden = r.id !== 'taiwan';
     tabButtons.forEach((b, i) => { const on = REGIONS[i] === r; b.classList.toggle('is-active', on); b.setAttribute('aria-selected', on); });
     mapImg.src = r.map;
     mapImg.alt = `Map of ${r.name} showing fieldwork locations`;
@@ -344,6 +493,7 @@ const GALLERY = [
   document.addEventListener('langchange', () => {
     GALLERY.forEach((site) => { if (markers[site.id]) markers[site.id].querySelector('.map-label').textContent = nameOf(site); });
     tabButtons.forEach((b, i) => { b.textContent = isZh() ? REGIONS[i].zh : REGIONS[i].name; });
+    provButtons.forEach((b, i) => { b.querySelector('.province-name').textContent = isZh() ? GROUPS[i].zh : GROUPS[i].name; });
     if (current) renderPanel(current);
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && current && !document.querySelector('dialog[open]')) close(); });
@@ -353,7 +503,12 @@ const GALLERY = [
     if (!site) return;
     switchRegion(REGIONS.find((r) => r.id === regionOf(site)));
     (mobile() ? document.getElementById('gallery') : stage).scrollIntoView({ behavior: 'smooth', block: 'start' });
-    setTimeout(() => { if (current !== site) select(site); }, 600);
+    const g = groupOf(site);
+    setTimeout(() => {
+      if (!current || current.id !== g.id) select(g);
+      const sec = panel.querySelector(`.panel-site[data-site="${id}"]`);
+      if (sec && !mobile()) setTimeout(() => { panel.scrollTop = sec.offsetTop - 16; }, 50);
+    }, 600);
   };
 
   window.addEventListener('resize', layout);

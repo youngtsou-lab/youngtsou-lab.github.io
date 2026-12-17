@@ -474,19 +474,12 @@ h3 {
 .tl-desc { color: #cfd4da; margin-top: 8px !important; }
 
 /* ---------- Beyond research (hobbies) ---------- */
-.hobby-grid { display: grid; grid-template-columns: repeat(auto-fill, 180px); gap: 16px; }
-.hobby-card {
-  margin: 0;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  overflow: hidden;
-}
-.hobby-card img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 30%; }
-.hobby-card figcaption { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px 12px; }
+.hobby-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 32px; }
+.hobby-item { margin: 0 -12px; padding: 10px 12px; }
+.hobby-item .hobby-tag { display: block; margin-bottom: 2px; }
+.modal.modal-hobby { width: min(520px, calc(100vw - 32px)); }
+.hobby-photo { display: block; width: 100%; height: auto; margin-top: 20px; border-radius: 8px; }
 .hobby-tag { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
-.hobby-title { font-weight: 600; font-size: 14px; line-height: 1.35; }
-.hobby-meta { color: var(--muted); font-size: 12px; line-height: 1.45; }
 
 /* ---------- Gallery ---------- */
 .section-intro { color: var(--muted); margin: -16px 0 36px; max-width: 72ch; }
@@ -505,12 +498,33 @@ h3 {
 }
 .region-tab:hover { color: var(--ink); border-color: var(--muted); }
 .region-tab.is-active { color: var(--bg); background: var(--accent); border-color: var(--accent); font-weight: 600; }
+.province-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 16px; }
+.province-tabs[hidden] { display: none; }
+.province-tab {
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 12px 8px 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px; font-weight: 600; line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.province-tab img { width: 52px; height: 52px; flex: none; border-radius: 6px; object-fit: cover; }
+.province-tab:hover { border-color: var(--muted); }
+.province-tab.is-active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+.panel-site + .panel-site { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.panel-site-name { font-size: 17px; font-weight: 600; margin: 0 0 2px; }
+.panel-site-sub { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
 
 .gallery-stage {
   position: relative;
   /* fit the browser window below the sticky nav bar (61px) with a small margin; 420–720px */
-  height: clamp(420px, calc(100vh - 61px - 40px), 720px);
-  height: clamp(420px, calc(100svh - 61px - 40px), 720px);
+  height: clamp(400px, calc(100vh - 61px - 40px), 600px);
+  height: clamp(400px, calc(100svh - 61px - 40px), 600px);
   scroll-margin-top: 81px;   /* land just below the sticky nav when scrolled to */
   overflow: hidden;
   border: 1px solid var(--line);
@@ -754,7 +768,10 @@ body.modal-open { overflow: hidden; }
   .tl-item { grid-template-columns: 1fr; gap: 4px; }
   .pub-main.is-clickable { margin: -10px -12px; padding: 10px 12px; }
   .card-wide { flex-direction: column; }
-  .hobby-grid { grid-template-columns: repeat(2, minmax(0, 160px)); gap: 12px; }
+  .hobby-list { grid-template-columns: 1fr; }
+  .province-tabs { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .province-tab { font-size: 13px; padding: 6px 10px 6px 6px; gap: 10px; }
+  .province-tab img { width: 44px; height: 44px; }
   .card-wide .card-fig { flex: none; }
   .card-wide .card-body { padding: 22px 24px 24px; }
   .gallery-stage { height: auto; overflow: visible; border: 0; background: none; border-radius: 0; }

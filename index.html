@@ -18,7 +18,7 @@
         <li><a href="#gallery" data-zh="野外工作">Fieldwork</a></li>
         <li><a href="#presentations" data-zh="發表">Presentations</a></li>
         <li><a href="#experience" data-zh="經歷">Experience</a></li>
-        <li hidden><a href="#beyond" data-zh="研究之外">Beyond</a></li>
+        <li><a href="#beyond" data-zh="研究之外">Beyond</a></li>
       </ul>
       <button class="lang-toggle" type="button" aria-label="Switch language / 切換語言">中文</button>
     </nav>
@@ -65,11 +65,11 @@
         </aside>
 
         <div>
-          <p class="bio" data-zh="我是國立臺灣大學地理環境資源學系的碩士生，研究興趣為構造測地學與構造地形學。我運用 InSAR 與 GNSS 等大地測量工具，探討與構造作用相關的地表變形，並進一步了解地下構造的活動性與演育。">
+          <p class="bio" data-zh="我是國立臺灣大學地理環境資源學系的碩士生，研究興趣為構造測地學與構造地形學。我結合野外調查與 InSAR、GNSS 等大地測量方法，探討與構造作用相關的地表變形，藉此了解地下構造的活動性，以及大地想告訴我們的故事。">
             I am an M.S. student in the Department of Geography at National Taiwan University.
-            My research interests lie in tectonic geodesy and tectonic geomorphology. I use geodetic tools such as InSAR
-            and GNSS to investigate surface deformation associated with tectonic processes, and
-            to better understand the activity and evolution of subsurface structures.
+            My research interests lie in tectonic geodesy and tectonic geomorphology. By combining field investigation
+            with geodetic methods such as InSAR and GNSS, I study surface deformation associated with tectonic processes
+            to understand the activity of subsurface structures and the stories the Earth has to tell.
           </p>
 
           <h3 data-zh="研究興趣">Research Interests</h3>
@@ -185,9 +185,10 @@
     <!-- ================= Fieldwork (map gallery) ================= -->
     <section id="gallery" class="section">
       <h2 class="section-title" data-zh="野外工作">Fieldwork</h2>
-      <p class="section-intro" data-zh="臺灣與海外野外調查、野外課程的照片。選擇地區後，點選地圖上的地點來瀏覽照片。">Photos from fieldwork and field courses in Taiwan and abroad. Choose a region, then select a location on the map to explore its photos.</p>
+      <p class="section-intro" data-zh="大學四年間走訪的臺灣與海外野外地點，收錄經典露頭的照片與描述。選擇地區後，臺灣依地質分區瀏覽，海外則點選地圖上的地點。">Field sites in Taiwan and abroad that I visited during my four undergraduate years, with photos and descriptions of classic outcrops. Choose a region: Taiwan is organized by geologic province, and sites abroad by location on the map.</p>
 
       <div class="region-tabs" id="region-tabs" role="tablist" aria-label="Map region"></div>
+      <div class="province-tabs" id="province-tabs" aria-label="Geologic provinces of Taiwan"></div>
       <div class="gallery-stage" id="gallery-stage">
         <div class="map-viewport">
           <div class="map" id="gallery-map">
@@ -297,44 +298,43 @@
 
 
     <!-- ================= Beyond research ================= -->
-    <!-- hidden for now: remove the hidden attribute (and on the nav link) to show again -->
-    <section id="beyond" class="section section-alt" hidden>
+    <section id="beyond" class="section section-alt">
       <h2 class="section-title" data-zh="研究之外">Beyond Research</h2>
       <p class="section-intro" data-zh="研究之外，我喜歡騎公路車和跑步。長距離的耐力運動讓我學會規劃配速、面對疲勞，也讓我有機會用雙腳和車輪認識不同的地方。">Outside research, I enjoy road cycling and running. Endurance sports have taught me to pace myself and push through fatigue, and they have taken me to places I might never have seen otherwise.</p>
-      <div class="hobby-grid">
-        <figure class="hobby-card">
-          <img src="assets/img/beyond/cycling-taipei-kaohsiung.jpg" alt="One-Day Taipei–Kaohsiung Ride, 360 km" loading="lazy">
-          <figcaption>
+      <ul class="hobby-list">
+        <li>
+          <div class="pub-main is-clickable hobby-item" role="button" tabindex="0" data-modal="modal-hobby-cycling-taipei-kaohsiung" aria-haspopup="dialog">
             <span class="hobby-tag" data-zh="公路車">Cycling</span>
-            <span class="hobby-title" data-zh="一日北高 360 km">One-Day Taipei–Kaohsiung Ride · 360 km</span>
-            <span class="hobby-meta" data-zh="2024 · 一天之內從臺北騎到高雄">2024 · Taipei to Kaohsiung in a single day</span>
-          </figcaption>
-        </figure>
-        <figure class="hobby-card">
-          <img src="assets/img/beyond/cycling-shikoku.jpg" alt="Cycling around Shikoku" loading="lazy">
-          <figcaption>
+            <p class="pub-title" data-zh="一日北高 360 km">One-Day Taipei–Kaohsiung Ride · 360 km</p>
+            <p class="pub-cite" data-zh="2024 · 一天之內從臺北騎到高雄">2024 · Taipei to Kaohsiung in a single day</p>
+            <span class="pub-more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span data-zh="查看照片">View photo</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="pub-main is-clickable hobby-item" role="button" tabindex="0" data-modal="modal-hobby-cycling-shikoku" aria-haspopup="dialog">
             <span class="hobby-tag" data-zh="公路車">Cycling</span>
-            <span class="hobby-title" data-zh="四國環島">Cycling around Shikoku</span>
-            <span class="hobby-meta" data-zh="2024 · 日本四國">2024 · Shikoku, Japan</span>
-          </figcaption>
-        </figure>
-        <figure class="hobby-card">
-          <img src="assets/img/beyond/triathlon-run.jpg" alt="Puyuma 51.5 Triathlon" loading="lazy">
-          <figcaption>
+            <p class="pub-title" data-zh="四國環島">Cycling around Shikoku</p>
+            <p class="pub-cite" data-zh="2024 · 日本四國">2024 · Shikoku, Japan</p>
+            <span class="pub-more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span data-zh="查看照片">View photo</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="pub-main is-clickable hobby-item" role="button" tabindex="0" data-modal="modal-hobby-triathlon-run" aria-haspopup="dialog">
             <span class="hobby-tag" data-zh="三鐵">Triathlon</span>
-            <span class="hobby-title" data-zh="普悠瑪 51.5 三鐵">Puyuma 51.5 Triathlon</span>
-            <span class="hobby-meta" data-zh="2024 · 臺東標準距離鐵人三項">2024 · Olympic-distance triathlon, Taitung</span>
-          </figcaption>
-        </figure>
-        <figure class="hobby-card">
-          <img src="assets/img/beyond/marathon-fuji.jpg" alt="Mt. Fuji International Marathon" loading="lazy">
-          <figcaption>
+            <p class="pub-title" data-zh="普悠瑪 51.5 三鐵">Puyuma 51.5 Triathlon</p>
+            <p class="pub-cite" data-zh="2024 · 臺東標準距離鐵人三項">2024 · Olympic-distance triathlon, Taitung</p>
+            <span class="pub-more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span data-zh="查看照片">View photo</span></span>
+          </div>
+        </li>
+        <li>
+          <div class="pub-main is-clickable hobby-item" role="button" tabindex="0" data-modal="modal-hobby-marathon-fuji" aria-haspopup="dialog">
             <span class="hobby-tag" data-zh="跑步">Running</span>
-            <span class="hobby-title" data-zh="富士山國際馬拉松">Mt. Fuji International Marathon</span>
-            <span class="hobby-meta" data-zh="2026 · 日本 全程馬拉松">2026 · Full marathon, Japan</span>
-          </figcaption>
-        </figure>
-      </div>
+            <p class="pub-title" data-zh="富士山國際馬拉松">Mt. Fuji International Marathon</p>
+            <p class="pub-cite" data-zh="2026 · 日本 全程馬拉松">2026 · Full marathon, Japan</p>
+            <span class="pub-more"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-9 8"/></svg><span data-zh="查看照片">View photo</span></span>
+          </div>
+        </li>
+      </ul>
     </section>
 
   </main>
@@ -425,6 +425,43 @@
         <img style="--ar:1.333" src="assets/img/presentations/ies-2024-poster.jpg" alt="Presenting the Shihcheng UAV photogrammetry poster">
         <img style="--ar:0.896" src="assets/img/presentations/ies-2024-award.jpg" alt="Receiving the Honorable Mention Award at the IES Summer Internship 2024 award ceremony">
       </div>
+    </div>
+  </dialog>
+
+  <!-- ================= Beyond research (photo modals) ================= -->
+  <dialog class="modal modal-pub modal-hobby" id="modal-hobby-cycling-taipei-kaohsiung" aria-labelledby="modal-hobby-cycling-taipei-kaohsiung-title">
+    <button class="modal-close" type="button" aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h2 class="modal-title" id="modal-hobby-cycling-taipei-kaohsiung-title" data-zh="一日北高 360 km">One-Day Taipei–Kaohsiung Ride · 360 km</h2>
+      <p class="pub-cite" data-zh="2024 · 一天之內從臺北騎到高雄">2024 · Taipei to Kaohsiung in a single day</p>
+      <img class="hobby-photo" src="assets/img/beyond/cycling-taipei-kaohsiung.jpg" alt="One-Day Taipei–Kaohsiung Ride, 360 km" loading="lazy">
+    </div>
+  </dialog>
+
+  <dialog class="modal modal-pub modal-hobby" id="modal-hobby-cycling-shikoku" aria-labelledby="modal-hobby-cycling-shikoku-title">
+    <button class="modal-close" type="button" aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h2 class="modal-title" id="modal-hobby-cycling-shikoku-title" data-zh="四國環島">Cycling around Shikoku</h2>
+      <p class="pub-cite" data-zh="2024 · 日本四國">2024 · Shikoku, Japan</p>
+      <img class="hobby-photo" src="assets/img/beyond/cycling-shikoku.jpg" alt="Cycling around Shikoku" loading="lazy">
+    </div>
+  </dialog>
+
+  <dialog class="modal modal-pub modal-hobby" id="modal-hobby-triathlon-run" aria-labelledby="modal-hobby-triathlon-run-title">
+    <button class="modal-close" type="button" aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h2 class="modal-title" id="modal-hobby-triathlon-run-title" data-zh="普悠瑪 51.5 三鐵">Puyuma 51.5 Triathlon</h2>
+      <p class="pub-cite" data-zh="2024 · 臺東標準距離鐵人三項">2024 · Olympic-distance triathlon, Taitung</p>
+      <img class="hobby-photo" src="assets/img/beyond/triathlon-run.jpg" alt="Puyuma 51.5 Triathlon" loading="lazy">
+    </div>
+  </dialog>
+
+  <dialog class="modal modal-pub modal-hobby" id="modal-hobby-marathon-fuji" aria-labelledby="modal-hobby-marathon-fuji-title">
+    <button class="modal-close" type="button" aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h2 class="modal-title" id="modal-hobby-marathon-fuji-title" data-zh="富士山國際馬拉松">Mt. Fuji International Marathon</h2>
+      <p class="pub-cite" data-zh="2026 · 日本 全程馬拉松">2026 · Full marathon, Japan</p>
+      <img class="hobby-photo" src="assets/img/beyond/marathon-fuji.jpg" alt="Mt. Fuji International Marathon" loading="lazy">
     </div>
   </dialog>
 
